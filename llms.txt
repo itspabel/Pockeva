@@ -1,0 +1,45 @@
+# Pockeva
+
+> Pockeva is a free, offline-first personal finance app for Android, built by Tasfiqul Alam Pabel. It records wallets, cards, income, expenses, shopping lists, borrowing and lending, and reports in a local database on the device.
+
+- Latest version: 1.1.1 (released 2026-11-27)
+- Platform: Android
+- Price: free; no account, email address or phone number required
+- Distribution: APK through GitHub Releases and the website (also installable with Obtainium); not on Google Play
+- License: proprietary, all rights reserved. The app source code is not published.
+- APK variants: universal (recommended), arm64-v8a (modern 64-bit phones), armeabi-v7a (older 32-bit phones)
+
+Features:
+
+- Income and expense tracking with categories and transaction history
+- Multiple wallets (cash, mobile financial services, bank accounts, custom) and cards, with optional bank account binding for cards
+- Shopping lists with quantities, units, purchase costs, history and reminders
+- Borrowing and lending records, including repayments, early settlement and due-date reminders
+- Financial summaries and charts, with PDF export
+- Local JSON backup and restore
+- Profile settings and light and dark themes
+
+Important limits: wallet and card balances are records entered by the user. Pockeva is not connected to banks or mobile financial services and does not verify balances. It is not a bank, payment processor, lender or financial adviser. Local data can be lost if the app is uninstalled or its storage is cleared without a backup.
+
+Privacy: according to the app's privacy policy, financial records stay on the device and the app uses no analytics, advertising networks or telemetry.
+
+## Docs
+
+- [README](https://raw.githubusercontent.com/itspabel/Pockeva/main/README.md): features, installation, APK choice, privacy and license
+- [Release notes](https://raw.githubusercontent.com/itspabel/Pockeva/main/release-notes.md): changes in older versions
+- [Privacy policy](https://pockeva.asf.run/privacy-policy.html): full policy
+- [Privacy summary](https://raw.githubusercontent.com/itspabel/Pockeva/main/privacy.md): what stays on the device
+- [Version metadata](https://raw.githubusercontent.com/itspabel/Pockeva/main/update.json): latest version number and release notes as JSON
+
+## Links
+
+- [Website](https://pockeva.asf.run/): overview, screenshots, FAQ and download
+- [Latest release](https://github.com/itspabel/Pockeva/releases/latest): official APK downloads
+- [Report a bug or request a feature](https://github.com/itspabel/Pockeva/issues/new/choose): GitHub issue forms
+
+## Optional
+
+- [Security policy](https://raw.githubusercontent.com/itspabel/Pockeva/main/SECURITY.md): private vulnerability reporting
+- [Contributing](https://raw.githubusercontent.com/itspabel/Pockeva/main/CONTRIBUTING.md): how to help
+- [Code of conduct](https://raw.githubusercontent.com/itspabel/Pockeva/main/CODE_OF_CONDUCT.md): community rules
+- [Support the developer](https://itspabel.github.io/Donate): donations
